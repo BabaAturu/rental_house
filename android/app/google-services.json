@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "999883146276",
+    "project_id": "rental-house-app-dc7cd",
+    "storage_bucket": "rental-house-app-dc7cd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:999883146276:android:3eb1af86837e7be02144b1",
+        "android_client_info": {
+          "package_name": "com.example.rental_house"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBejMtIH8kK2zVSDxFZoclAlF7DL-e-PLM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

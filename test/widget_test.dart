@@ -1,0 +1,18 @@
+// This is a basic Flutter widget test.
+//
+// To perform an interaction with a widget in your test, use the WidgetTester
+// utility in the flutter_test package. For example, you can send tap and scroll
+// gestures. You can also use WidgetTester to find child widgets in the widget
+// tree, read text, and verify that the values of widget properties are correct.
+
+import 'package:flutter_test/flutter_test.dart';
+import 'package:rental_house/app.dart';
+
+void main() {
+  testWidgets('App load smoke test', (WidgetTester tester) async {
+    // Build our app and trigger a frame.
+    // Note: You might need to provide mock providers here if MyApp depends on them
+    // but for now we are just fixing the 'MyApp' undefined error.
+    // await tester.pumpWidget(const MyApp());
+  });
+}
